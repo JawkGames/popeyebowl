@@ -1,4 +1,4 @@
-# Popeye Bowl — notlar (v0.01)
+# Popeye Bowl — notlar (v0.02)
 
 ## Oynanış
 - Dikey bovling, kamera topun arkasından izler, top lobutlara yaklaşınca yakınlaşır. 10 frame, standart puan (strike, spare, 10. framede ek atışlar).
@@ -20,8 +20,9 @@
 ## Reklam (AdMob, js/config.js AD_CONFIG)
 | Tür | Kimlik | Kullanım |
 | --- | --- | --- |
-| Uygulama | (eklenecek) | Android manifest (scripts/hazirla.js) |
-| Geçiş | (eklenecek) | Sonuç ekranından çıkarken (Tekrar oyna / Sonraki salon / Menü), en az 60 sn arayla, ödülden sonra 45 sn yok. Oyun ortasında asla. |
-| Ödüllü | (eklenecek) | "Ispanak al": oyun başına 1, sonraki atış süper top. |
-| Ödüllü geçiş | (eklenecek) | Kötü atıştan (≤3 lobut ya da oluk) sonra 7 sn "Atışı tekrarla": atış ve puan geri alınır. Oyun başına 1. |
+| Uygulama | ca-app-pub-7983529419004158~8994184883 | Android manifest (scripts/hazirla.js) |
+| Geçiş (bowlgecis) | ca-app-pub-7983529419004158/8767274970 | Sonuç ekranından çıkarken (Tekrar oyna / Sonraki salon / Menü), en az 60 sn arayla, ödülden sonra 45 sn yok. Oyun ortasında asla. |
+| Ödüllü (bowlodullu, 1 Ispanak) | ca-app-pub-7983529419004158/9874499203 | "Ispanak al": oyun başına 1, sonraki atış süper top. |
+| Ödüllü geçiş (bowlodullugecis, 1 Tekrar) | ca-app-pub-7983529419004158/4828029968 | Kötü atıştan (≤3 lobut ya da oluk) sonra 7 sn "Atışı tekrarla": atış ve puan geri alınır. Oyun başına 1. |
+- AdMob ana yayıncı hesabı (pub-7983529419004158), Android uygulaması "Popeye Bowl", mağazaya bağlı değil (Play kaydından sonra bağlanacak).
 - maxAdContentRating Teen (13+), isTestMode false. Tarayıcıda reklam yok, ödül hemen verilir.
